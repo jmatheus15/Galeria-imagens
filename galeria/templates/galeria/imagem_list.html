@@ -2,7 +2,7 @@
 
 {% block conteudo %}
 
-    <!-- BOTÃO NOVA IMAGEM -->
+    <!-- btn nova imagem -->
     <div class="barra-acoes">
         <a href="{% url 'criar_imagem' %}" class="btn-nova-imagem">+ Nova Imagem</a>
     </div>
@@ -36,7 +36,7 @@
                     <h3>{{ img.titulo|upper }}</h3>
                 </div>
 
-                <!-- BOTÕES CRUD -->
+                <!-- Btn de ação -->
                 <div class="acoes-card">
                     <a href="{% url 'editar_imagem' img.pk %}" class="btn-editar-card">✏️</a>
                     <a href="{% url 'deletar_imagem' img.pk %}" class="btn-deletar-card">🗑️</a>

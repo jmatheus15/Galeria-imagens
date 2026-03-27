@@ -28,7 +28,6 @@ DEBUG = True
 ALLOWED_HOSTS = []
 
 
-# Application definition
 
 INSTALLED_APPS = [
     'django.contrib.admin',
@@ -76,10 +75,10 @@ WSGI_APPLICATION = 'projeto.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'galeria_db',            # Nome da base de dados que vai criar no Postgres
-        'USER': 'postgres',              # O seu utilizador do Postgres (geralmente é 'postgres')
-        'PASSWORD': '1234',    # A palavra-passe do seu Postgres
-        'HOST': 'localhost',             # Onde a base de dados está a correr (o seu PC)
+        'NAME': 'galeria_db',            
+        'USER': 'postgres',              
+        'PASSWORD': '1234',    
+        'HOST': 'localhost',             
         'PORT': '5432',
     }
 }

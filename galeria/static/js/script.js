@@ -1,4 +1,4 @@
-// === MODAL ===
+//modal
 function abrirModal(srcImagem) {
     let modal = document.getElementById("meuModal");
     let imgModal = document.getElementById("imagemModal");

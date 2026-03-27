@@ -1,21 +1,17 @@
-/* ========================================= */
-/* 1. GERAL E DARK MODE                      */
-/* ========================================= */
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #121212; /* Fundo quase preto, estilo Netflix */
-    color: #ffffff; /* Letras brancas */
+    background-color: #121212; 
+    color: #ffffff; 
     margin: 0;
-    padding: 40px; /* Mais espaço nas bordas */
+    padding: 40px; 
 }
 
-/* ========================================= */
-/* 2. CABEÇALHO E BOTÕES DE FILTRO           */
-/* ========================================= */
+
+
 .cabecalho-colecoes {
     max-width: 1000px;
-    margin: 0 auto 30px auto; /* Centraliza a área e dá margem em baixo */
-    text-align: left; /* Alinha o texto à esquerda como na sua imagem */
+    margin: 0 auto 30px auto;
+    text-align: left; 
 }
 
 .cabecalho-colecoes h2 {
@@ -24,17 +20,17 @@ body {
 }
 
 .cabecalho-colecoes p {
-    color: #aaaaaa; /* Cinza claro para o subtítulo */
+    color: #aaaaaa; 
     margin-bottom: 20px;
 }
 
 .filtros {
     display: flex;
-    gap: 15px; /* Espaço entre os botões */
+    gap: 15px; 
     flex-wrap: wrap;
 }
 
-/* O design dos botões vazados (com borda) */
+
 .btn-filtro {
     background-color: transparent;
     color: #ffffff;
@@ -47,21 +43,21 @@ body {
     transition: all 0.3s ease;
 }
 
-/* Quando passa o rato ou quando o botão está selecionado */
+/* hover para mudar a cor quando estiver selecionado*/
 .btn-filtro:hover, .btn-filtro.ativo {
     background-color: #ffffff;
-    color: #000000; /* Inverte as cores */
+    color: #000000; 
 }
 
-/* Filtros agora são links */
+
 .btn-filtro {
     text-decoration: none;
     display: inline-block;
 }
 
-/* ========================================= */
-/* 3. A GALERIA E OS CARDS                   */
-/* ========================================= */
+
+/* CARDS*/
+
 .galeria-container {
     display: flex;
     flex-wrap: wrap;
@@ -71,23 +67,23 @@ body {
     margin: 0 auto;
 }
 
-/* O Cartão agora precisa ser relativo para segurar o texto absoluto */
+
 .item-galeria {
-    position: relative; /* FUNDAMENTAL: Prende o texto aqui dentro */
-    width: 48%; /* Ocupa quase metade da tela (2 colunas) como na sua foto */
-    min-width: 300px; /* Para não ficar muito pequeno em celulares */
+    position: relative; 
+    width: 48%; 
+    min-width: 300px; 
     height: 300px;
     border-radius: 8px;
     overflow: hidden; /* Corta o que passar das bordas arredondadas */
     cursor: pointer;
     
-    /* Efeito Hover no card inteiro que você pediu */
+    /*Hover*/
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* O Efeito Hover de ampliação */
+/*  Hover de ampliação */
 .item-galeria:hover {
-    transform: scale(1.03); /* Amplia 3% (suave) */
+    transform: scale(1.03); 
     box-shadow: 0 10px 30px rgba(0,0,0,0.8);
 }
 
@@ -98,13 +94,13 @@ body {
     display: block;
 }
 
-/* A película escura com o texto (Overlay) */
+/*Overlay*/
 .overlay-texto {
     position: absolute;
-    bottom: 0; /* Cola na parte de baixo do card */
+    bottom: 0;
     left: 0;
     right: 0;
-    /* Faz um degradê: transparente no meio da foto, preto em baixo */
+    /*degradê */
     background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
     padding: 30px 20px 20px 20px;
     text-align: center;
@@ -114,11 +110,11 @@ body {
     margin: 0;
     font-size: 1.5rem;
     letter-spacing: 1px;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.8); /* Sombra na letra para destacar */
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
 }
 
 
-/* 4. O MODAL (PARA O PASSO 10)*/
+/* 4. O MODAL*/
 
 .modal {
     display: none;
@@ -155,9 +151,8 @@ body {
     color: #aaaaaa;
 }
 
-/* ========================================= */
-/* 5. FORMULÁRIOS                            */
-/* ========================================= */
+
+/* forms */
 
 .form-container {
     max-width: 500px;
@@ -243,9 +238,9 @@ body {
     color: black;
 }
 
-/* ========================================= */
-/* 6. CONFIRMAR DELETE                       */
-/* ========================================= */
+
+/* DELETE*/
+
 
 .delete-container {
     max-width: 500px;
@@ -293,9 +288,9 @@ body {
     background: #ff0000;
 }
 
-/* ========================================= */
-/* 7. BOTÃO NOVA IMAGEM E CRUD NOS CARDS     */
-/* ========================================= */
+
+/*Botão de açao das imagens */
+
 
 .barra-acoes {
     max-width: 1000px;

@@ -1,4 +1,3 @@
-# projeto/urls.py
 from django.contrib import admin
 from django.urls import path, include
 from django.conf import settings
@@ -9,6 +8,6 @@ urlpatterns = [
     path('', include('galeria.urls')), # Conectando as rotas do app galeria
 ]
 
-# Configuração para o Django mostrar as imagens durante o desenvolvimento
+# Configuração para o Django exibir as imagens durante o desenvolvimento
 if settings.DEBUG:
     urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

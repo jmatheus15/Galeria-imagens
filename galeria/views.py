@@ -12,7 +12,7 @@ class ImagemListView(ListView):
     def get_queryset(self):
         categoria_id = self.request.GET.get('categoria')
         if categoria_id:
-            return Imagem.objects.filter(categoria_id=categoria_id)
+            return Imagem.objects.filter(categoria_id=categoria_id) #filtra comparando os id
         return Imagem.objects.all()
 
     def get_context_data(self, **kwargs):
